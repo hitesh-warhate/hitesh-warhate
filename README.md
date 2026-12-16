@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://hiteshwarhate.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/hitesh-warhate"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/hitesh-warhate-3b8b1731b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:hiteshwarhate5@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://hiteshwarhate.vercel.app/Hitesh_Warhate_Resume.pdf"><img src="https://img.shields.io/badge/Resume-2ea44f?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
 </p>
@@ -80,4 +80,4 @@
 
 ---
 
-<p align="center"><i>Let's build something together. Reach me on <a href="https://linkedin.com/in/hitesh-warhate">LinkedIn</a> or by <a href="mailto:hiteshwarhate5@gmail.com">email</a>.</i></p>
+<p align="center"><i>Let's build something together. Reach me on <a href="https://www.linkedin.com/in/hitesh-warhate-3b8b1731b/">LinkedIn</a> or by <a href="mailto:hiteshwarhate5@gmail.com">email</a>.</i></p>
